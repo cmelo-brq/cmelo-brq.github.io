@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ferramentas prontas para o Claude · cmelo-brq</title>
+  <meta name="description" content="Coleção aberta de skills e ferramentas para o Claude, feitas na BRQ para tarefas do dia a dia. Escolha uma, instale em dois comandos e use.">
+  <link rel="canonical" href="https://cmelo-brq.github.io/">
+  <meta name="theme-color" content="#000000">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Open Graph: cartão ao colar o link (LinkedIn, WhatsApp, Teams, Slack, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ferramentas para o Claude · cmelo-brq">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://cmelo-brq.github.io/">
+  <meta property="og:title" content="Ferramentas prontas para o Claude">
+  <meta property="og:description" content="Coleção aberta de skills para o Claude, feitas na BRQ. Escolha uma, instale em dois comandos e use.">
+  <meta property="og:image" content="https://cmelo-brq.github.io/assets/img/og-image.png">
+  <meta property="og:image:secure_url" content="https://cmelo-brq.github.io/assets/img/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ferramentas prontas para o Claude: coleção aberta de skills feitas na BRQ, com Software X-Ray, Knowledge Builder e mais em breve.">
+
+  <!-- Cartão no X/Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ferramentas prontas para o Claude">
+  <meta name="twitter:description" content="Coleção aberta de skills para o Claude, feitas na BRQ. Escolha uma, instale em dois comandos e use.">
+  <meta name="twitter:image" content="https://cmelo-brq.github.io/assets/img/og-image.png">
+  <meta name="twitter:image:alt" content="Ferramentas prontas para o Claude: coleção aberta de skills feitas na BRQ.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Ferramentas prontas para o Claude",
+    "url": "https://cmelo-brq.github.io/",
+    "inLanguage": "pt-BR",
+    "hasPart": [
+      { "@type": "SoftwareSourceCode", "name": "BRQ Software X-Ray", "codeRepository": "https://github.com/cmelo-brq/brq-software-xray", "url": "https://cmelo-brq.github.io/brq-software-xray/", "programmingLanguage": "Python", "version": "1.1.0" },
+      { "@type": "SoftwareSourceCode", "name": "BRQ Knowledge Builder", "codeRepository": "https://github.com/cmelo-brq/brq-knowledge-builder", "url": "https://cmelo-brq.github.io/brq-knowledge-builder/", "programmingLanguage": "Python", "version": "1.0.0" }
+    ]
+  }
+  </script>
+
+  <link rel="preload" href="assets/fonts/aspekta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-mono-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<!-- Logo e grafismos isométricos (linha fina), reutilizados com <use> -->
+<svg width="0" height="0" class="absolute" aria-hidden="true" focusable="false">
+  <symbol id="logo-brq" viewBox="164 98 1239 702">
+    <path fill="currentColor" d="M649.4 438.39H649.18V648.36C649.18 652.56 652.58 655.96 656.78 655.96H746.73C750.93 655.96 754.33 652.56 754.33 648.36V344.91H846.52C850.72 344.91 854.12 341.51 854.12 337.31V249.93C854.12 245.57 850.550 242.15 846.19 242.32C739.57 246.38 653.85 331.88 649.38 438.4L649.4 438.39Z"/>
+    <path fill="currentColor" d="M373.63 242.41H268.15V106.43C268.15 102.23 264.75 98.83 260.55 98.83H172.06C167.86 98.83 164.46 102.23 164.46 106.43V146.42C164.46 259.21 255.57 345.15 368.21 345.77L408.15 345.79H418.53C450.03 345.79 475.56 371.33 475.56 402.82V494.76C475.56 526.26 450.02 551.79 418.53 551.79H326.66C295.16 551.79 269.63 526.25 269.63 494.76V379.29C269.63 375.09 266.23 371.69 262.03 371.69H172.08C167.88 371.69 164.48 375.09 164.48 379.29V451.58C164.48 569.53 267.7 664.26 387.34 656.51C486.76 650.07 566.27 571.070 577.63 472.09C591.9 347.79 495.09 242.4 373.66 242.4L373.63 242.41Z"/>
+    <path fill="currentColor" d="M1096.41 656.02H1201.89V792C1201.89 796.2 1205.29 799.6 1209.49 799.6H1297.98C1302.18 799.6 1305.58 796.2 1305.58 792V752.01C1305.58 571.91 1214.47 553.28 1101.83 552.66L1061.89 552.64H1051.51C1020.01 552.64 994.48 527.1 994.48 495.61V403.67C994.48 372.17 1020.02 346.64 1051.51 346.64H1143.38C1174.88 346.64 1200.41 372.18 1200.41 403.67V519.73C1200.41 523.93 1203.81 527.33 1208.01 527.33H1297.96C1302.16 527.33 1305.56 523.93 1305.56 519.73V446.85C1305.56 328.9 1202.34 234.17 1082.7 241.92C983.28 248.36 903.77 327.36 892.41 426.34C878.14 550.64 974.95 656.03 1096.38 656.03L1096.41 656.02Z"/>
+    <path fill="currentColor" d="M1356.53 289.03C1347.5 289.03 1339.41 287.07 1332.49 283.19C1325.5 279.28 1320 273.69 1316.15 266.57C1312.36 259.55 1310.43 251.25 1310.43 241.89C1310.43 232.53 1312.35 224.22 1316.14 217.14C1319.99 209.96 1325.49 204.34 1332.49 200.42C1339.41 196.55 1347.49 194.58 1356.53 194.58C1365.57 194.58 1373.47 196.54 1380.39 200.42C1387.4 204.34 1392.89 209.97 1396.74 217.14C1400.53 224.22 1402.45 232.54 1402.45 241.89C1402.45 251.24 1400.53 259.54 1396.73 266.57C1392.89 273.68 1387.39 279.27 1380.39 283.19C1373.47 287.06 1365.44 289.03 1356.53 289.03ZM1356.53 203.18C1348.98 203.18 1342.31 204.78 1336.68 207.92C1331.06 211.07 1326.82 215.41 1323.71 221.21C1320.6 227.02 1319.02 233.99 1319.02 241.9C1319.02 249.81 1320.6 256.74 1323.71 262.49C1326.81 268.23 1331.06 272.55 1336.68 275.7C1342.3 278.85 1348.98 280.44 1356.53 280.44C1364.08 280.44 1370.57 278.84 1376.2 275.7C1381.83 272.55 1386.08 268.23 1389.17 262.49C1392.28 256.73 1393.86 249.8 1393.86 241.9C1393.86 234 1392.28 227.02 1389.16 221.21C1386.06 215.42 1381.82 211.08 1376.19 207.93C1370.56 204.78 1363.94 203.19 1356.52 203.19L1356.53 203.18Z"/>
+    <path fill="currentColor" d="M1338.15 226.81V223.86V224.04V217.1H1347.51V265.83H1338.15V226.81Z"/>
+    <path fill="currentColor" d="M1344.74 240.34L1356.53 239.65C1359.77 239.54 1362.17 238.87 1363.73 237.65C1365.29 236.44 1366.07 234.68 1366.07 232.36C1366.07 230.04 1365.29 228.34 1363.73 227.24C1362.17 226.14 1359.77 225.59 1356.53 225.59H1344.91L1346.82 217.09H1356.53C1362.77 217.09 1367.57 218.39 1370.93 220.99C1374.28 223.59 1375.96 227.32 1375.96 232.18C1375.96 237.04 1374.28 240.48 1370.93 243.19C1367.58 245.91 1362.78 247.44 1356.53 247.79L1344.74 248.48V240.33V240.34Z"/>
+    <path fill="currentColor" d="M1354.45 246.06L1363.82 244.67C1368.21 251.03 1372.2 258.08 1375.79 265.83H1365.21C1362.44 258.89 1358.85 252.3 1354.46 246.06H1354.45Z"/>
+  </symbol>
+  <symbol id="iso-cubos" viewBox="40 70 280 280">
+    <g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M60 240 120 210 180 240 120 270Z"/><path d="M60 240v60l60 30v-60Z"/><path d="M120 270v60l60-30v-60Z"/>
+      <path d="M180 240 240 210 300 240 240 270Z"/><path d="M180 240v60l60 30v-60Z"/><path d="M240 270v60l60-30v-60Z"/>
+      <path d="M120 180 180 150 240 180 180 210Z"/><path d="M120 180v60l60 30v-60Z"/><path d="M180 210v60l60-30v-60Z"/>
+      <path d="M150 120 210 90 270 120 210 150Z"/><path d="M150 120v60l60 30v-60Z"/><path d="M210 150v60l60-30v-60Z"/>
+    </g>
+  </symbol>
+  <symbol id="iso-esfera" viewBox="60 60 280 320">
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M200 80 320 150v140l-120 70-120-70V150Z"/><path d="M200 80v280"/>
+      <path d="M80 220l120 70 120-70"/><path d="M80 150l120 70 120-70"/>
+      <path d="M140 115l60 35 60-35"/><path d="M140 325l60-35 60 35"/>
+    </g>
+  </symbol>
+  <symbol id="iso-torre" viewBox="60 60 280 340">
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M120 320 200 280 280 320 200 360Z"/><path d="M120 320v20l80 40v-20Z"/><path d="M200 360v20l80-40v-20Z"/>
+      <g opacity=".85"><path d="M130 290 200 255 270 290 200 325Z"/><path d="M130 290v20l70 35v-20Z"/><path d="M200 325v20l70-35v-20Z"/></g>
+      <g opacity=".7"><path d="M140 260 200 230 260 260 200 290Z"/><path d="M140 260v20l60 30v-20Z"/><path d="M200 290v20l60-30v-20Z"/></g>
+      <g opacity=".55"><path d="M150 230 200 205 250 230 200 255Z"/><path d="M150 230v20l50 25v-20Z"/><path d="M200 255v20l50-25v-20Z"/></g>
+      <g opacity=".45"><path d="M160 200 200 180 240 200 200 220Z"/><path d="M200 180V80"/></g>
+    </g>
+  </symbol>
+  <symbol id="iso-escada" viewBox="30 150 380 240">
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M40 320 100 290 160 320 100 350Z"/><path d="M40 320v20l60 30v-20Z"/><path d="M100 350v20l60-30v-20Z"/>
+      <path d="M100 290 160 260 220 290 160 320Z"/><path d="M100 290v20l60 30v-20Z"/><path d="M160 320v20l60-30v-20Z"/>
+      <path d="M160 260 220 230 280 260 220 290Z"/><path d="M160 260v20l60 30v-20Z"/><path d="M220 290v20l60-30v-20Z"/>
+      <path d="M220 230 280 200 340 230 280 260Z"/><path d="M220 230v20l60 30v-20Z"/><path d="M280 260v20l60-30v-20Z"/>
+      <path d="M280 200 340 170 400 200 340 230Z"/><path d="M280 200v20l60 30v-20Z"/><path d="M340 230v20l60-30v-20Z"/>
+    </g>
+  </symbol>
+</svg>
+
+<a href="#conteudo" class="mono sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-full focus:bg-white focus:px-5 focus:py-3 focus:text-black">Pular para o conteúdo</a>
+
+<!-- Topo -->
+<header class="sticky top-0 z-50 border-b border-white/18 bg-black/92 backdrop-blur-md">
+  <div class="wrap flex min-h-[72px] items-center gap-8">
+    <a href="#topo" class="flex items-center gap-3.5 text-white" aria-label="Início: ferramentas para o Claude">
+      <svg class="h-[26px] w-auto" viewBox="0 0 1239 702" role="img" aria-label="BRQ"><use href="#logo-brq"/></svg>
+      <span class="hidden h-[22px] w-px bg-white/18 sm:block" aria-hidden="true"></span>
+      <span class="mono hidden text-gray-400 sm:inline">Ferramentas</span>
+    </a>
+    <nav class="mono ml-auto hidden gap-8 lg:flex" aria-label="Seções">
+      <a href="#ferramentas" class="py-2 text-gray-400 transition-colors hover:text-white">Ferramentas</a>
+      <a href="#instalacao" class="py-2 text-gray-400 transition-colors hover:text-white">Instalação</a>
+      <a href="#repositorios" class="py-2 text-gray-400 transition-colors hover:text-white">Repositórios</a>
+    </nav>
+    <a href="https://github.com/cmelo-brq" class="btn btn-line-light ml-auto min-h-10 px-[18px] py-2.5 text-xs lg:ml-0">GitHub <span class="arr" aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- Abertura -->
+  <section id="topo" class="overflow-hidden bg-black pt-10 text-white lg:pt-16" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="grid items-end gap-8 pb-12 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-16 lg:pb-16">
+        <div class="flex flex-col items-start gap-8">
+          <span class="tag border-[1.5px] border-white/40 py-[9px] text-white">Coleção aberta · Skills para Claude</span>
+          <h1 id="hero-title" class="display text-[clamp(52px,7.4vw,108px)] leading-[0.94]">Ferramentas prontas para o&nbsp;Claude.</h1>
+          <p class="max-w-[44ch] text-[clamp(19px,1.6vw,22px)] text-gray-400">Skills feitas na BRQ para tarefas do dia a dia, abertas para qualquer pessoa usar. Escolha uma, instale em dois comandos e peça no chat.</p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#ferramentas" class="btn btn-light">Ver as ferramentas <span class="arr" aria-hidden="true">↓</span></a>
+            <a href="#instalacao" class="btn btn-line-light">Como instalar</a>
+          </div>
+        </div>
+        <div class="order-first w-[min(64%,300px)] lg:order-none lg:w-full lg:max-w-[500px] lg:justify-self-end" aria-hidden="true">
+          <svg class="iso h-auto w-full" viewBox="0 0 280 280"><use href="#iso-cubos"/></svg>
+        </div>
+      </div>
+
+      <ol class="grid border-t border-white/18 md:grid-cols-3" aria-label="Como usar">
+        <li class="flex flex-col gap-1.5 py-5 md:py-6 md:pr-6">
+          <span class="mono text-gray-400">01 · Escolha</span>
+          <span class="display text-2xl leading-tight">Uma ferramenta por tarefa</span>
+          <span class="text-base text-gray-400">Cada uma resolve um problema e traz tudo o que precisa para rodar.</span>
+        </li>
+        <li class="flex flex-col gap-1.5 border-t border-white/18 py-5 md:border-t-0 md:border-l md:px-6 md:py-6">
+          <span class="mono text-gray-400">02 · Instale</span>
+          <span class="display text-2xl leading-tight">Dois comandos</span>
+          <span class="text-base text-gray-400">No Claude Code, como plugin. No Claude.ai, enviando a pasta da skill em .zip.</span>
+        </li>
+        <li class="flex flex-col gap-1.5 border-t border-white/18 py-5 md:border-t-0 md:border-l md:px-6 md:py-6">
+          <span class="mono text-gray-400">03 · Use</span>
+          <span class="display text-2xl leading-tight">Peça no chat</span>
+          <span class="text-base text-gray-400">Em linguagem natural, apontando a sua pasta, repositório ou documentos.</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 01 · Ferramentas -->
+  <section id="ferramentas" class="bg-gray-200 py-24 text-black lg:py-32" aria-labelledby="tools-title">
+    <div class="wrap">
+      <div class="mb-12 grid items-end gap-5 lg:mb-16 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-16">
+        <div>
+          <span class="mono mb-5 block text-gray-800">01 / Ferramentas</span>
+          <h2 id="tools-title" class="display text-[clamp(44px,6.2vw,88px)] leading-none">O catálogo.</h2>
+        </div>
+        <p class="max-w-[46ch] text-xl text-gray-800 lg:justify-self-end">A coleção cresce à medida que novas ferramentas ficam prontas. Cada uma tem página própria, com exemplos e instruções completas.</p>
+      </div>
+
+      <div class="grid gap-4 lg:grid-cols-2">
+
+        <!-- Ferramenta: BRQ Software X-Ray -->
+        <article id="software-xray" class="flex flex-col gap-8 rounded-lg bg-white p-7 sm:p-10 xl:p-12" aria-labelledby="xray-title">
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex flex-wrap items-center gap-4"><span class="tag tag-roxo">Código-fonte</span><span class="mono text-gray-800">v1.1.0</span></div>
+            <svg class="iso -mt-2 size-20 shrink-0" viewBox="0 0 280 320" aria-hidden="true"><use href="#iso-esfera"/></svg>
+          </div>
+          <div>
+            <h3 id="xray-title" class="display text-[clamp(32px,3.1vw,46px)] leading-[1.02]">BRQ Software <span class="whitespace-nowrap">X-Ray</span></h3>
+            <p class="mt-3 text-xl leading-snug text-gray-800">O raio-X completo de qualquer software.</p>
+          </div>
+          <p class="max-w-[56ch] text-[17px] leading-relaxed text-gray-800">Lê todo o código e os documentos de um sistema, moderno ou legado, e gera uma base de conhecimento que responde perguntas técnicas sem acesso ao código. Útil em auditoria técnica e due diligence.</p>
+          <dl class="border-b border-black/14">
+            <div class="grid grid-cols-[72px_minmax(0,1fr)] items-baseline gap-4 border-t border-black/14 py-3.5"><dt class="mono text-gray-800">Lê</dt><dd class="text-[17px] leading-snug">Código de qualquer sistema: Node, Python, Java, .NET, Go, COBOL, Delphi, VB6, PL/SQL…</dd></div>
+            <div class="grid grid-cols-[72px_minmax(0,1fr)] items-baseline gap-4 border-t border-black/14 py-3.5"><dt class="mono text-gray-800">Gera</dt><dd class="text-[17px] leading-snug"><code class="rounded-xs bg-gray-100 px-2 py-0.5 text-[15px] font-semibold">xray-&lt;projeto&gt;</code>, com o trecho de código que prova cada afirmação</dd></div>
+          </dl>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex min-h-32 flex-col gap-4 rounded-md bg-black p-5 text-white"><b class="display text-[clamp(32px,2.7vw,42px)] leading-none">7</b><span class="mt-auto text-[15px] leading-snug text-gray-400">fases de análise, do repositório à base verificada</span></div>
+            <div class="flex min-h-32 flex-col gap-4 rounded-md bg-gray-200 p-5"><b class="display text-[clamp(32px,2.7vw,42px)] leading-none">17</b><span class="mt-auto text-[15px] leading-snug text-gray-800">tipos de documento padronizados na base</span></div>
+            <div class="flex min-h-32 flex-col gap-4 rounded-md bg-gray-200 p-5"><b class="display text-[clamp(32px,2.7vw,42px)] leading-none">100+</b><span class="mt-auto text-[15px] leading-snug text-gray-800">extensões de arquivo, modernas e legadas</span></div>
+            <div class="flex min-h-32 flex-col gap-4 rounded-md bg-gray-200 p-5"><b class="display text-[clamp(32px,2.7vw,42px)] leading-none">13</b><span class="mt-auto text-[15px] leading-snug text-gray-800">temas de auditoria no catálogo de perguntas</span></div>
+          </div>
+          <div class="mt-auto flex flex-wrap gap-3">
+            <a href="https://cmelo-brq.github.io/brq-software-xray/" class="btn btn-dark">Página da ferramenta <span class="arr" aria-hidden="true">→</span></a>
+            <a href="https://github.com/cmelo-brq/brq-software-xray" class="btn btn-line-dark">Repositório <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- Ferramenta: BRQ Knowledge Builder -->
+        <article id="knowledge-builder" class="flex flex-col gap-8 rounded-lg bg-white p-7 sm:p-10 xl:p-12" aria-labelledby="kb-title">
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex flex-wrap items-center gap-4"><span class="tag tag-verde">Documentos</span><span class="mono text-gray-800">v1.0.0</span></div>
+            <svg class="iso -mt-2 size-20 shrink-0" viewBox="0 0 280 340" aria-hidden="true"><use href="#iso-torre"/></svg>
+          </div>
+          <div>
+            <h3 id="kb-title" class="display text-[clamp(32px,3.1vw,46px)] leading-[1.02]">BRQ Knowledge Builder</h3>
+            <p class="mt-3 text-xl leading-snug text-gray-800">Todos os seus documentos, numa base só.</p>
+          </div>
+          <p class="max-w-[56ch] text-[17px] leading-relaxed text-gray-800">Lê tudo o que existe numa pasta, local ou do SharePoint, e organiza numa base de conhecimento com a fonte de cada informação. Cada geração vira uma versão selada, que nunca muda.</p>
+          <dl class="border-b border-black/14">
+            <div class="grid grid-cols-[72px_minmax(0,1fr)] items-baseline gap-4 border-t border-black/14 py-3.5"><dt class="mono text-gray-800">Lê</dt><dd class="text-[17px] leading-snug">Word, Excel, PowerPoint, PDF, e-mails, imagens, diagramas, .zip e todas as subpastas</dd></div>
+            <div class="grid grid-cols-[72px_minmax(0,1fr)] items-baseline gap-4 border-t border-black/14 py-3.5"><dt class="mono text-gray-800">Gera</dt><dd class="text-[17px] leading-snug"><code class="rounded-xs bg-gray-100 px-2 py-0.5 text-[15px] font-semibold">kb-&lt;nome&gt;@v001</code>, somente leitura e com selo de verificação</dd></div>
+          </dl>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex min-h-32 flex-col gap-4 rounded-md bg-black p-5 text-white"><b class="display text-[clamp(32px,2.7vw,42px)] leading-none">40+</b><span class="mt-auto text-[15px] leading-snug text-gray-400">tipos de arquivo lidos</span></div>
+            <div class="flex min-h-32 flex-col gap-4 rounded-md bg-gray-200 p-5"><b class="display text-[clamp(32px,2.7vw,42px)] leading-none">12</b><span class="mt-auto text-[15px] leading-snug text-gray-800">tipos de informação organizados</span></div>
+            <div class="flex min-h-32 flex-col gap-4 rounded-md bg-gray-200 p-5"><b class="display text-[clamp(32px,2.7vw,42px)] leading-none">0</b><span class="mt-auto text-[15px] leading-snug text-gray-800">alterações na pasta de origem</span></div>
+            <div class="flex min-h-32 flex-col gap-4 rounded-md bg-gray-200 p-5"><b class="display text-[clamp(32px,2.7vw,42px)] leading-none">v001…</b><span class="mt-auto text-[15px] leading-snug text-gray-800">versões seladas, que nunca mudam</span></div>
+          </div>
+          <div class="mt-auto flex flex-wrap gap-3">
+            <a href="https://cmelo-brq.github.io/brq-knowledge-builder/" class="btn btn-dark">Página da ferramenta <span class="arr" aria-hidden="true">→</span></a>
+            <a href="https://github.com/cmelo-brq/brq-knowledge-builder" class="btn btn-line-dark">Repositório <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- Próximas ferramentas -->
+        <article id="em-breve" class="grid items-center gap-6 rounded-lg border border-dashed border-black/35 p-7 sm:p-10 md:grid-cols-[auto_minmax(0,1fr)] lg:col-span-2 lg:grid-cols-[auto_minmax(0,1fr)_auto] lg:gap-8" aria-labelledby="soon-title">
+          <svg class="iso hidden h-[76px] w-[120px] md:block" viewBox="0 0 380 240" aria-hidden="true"><use href="#iso-escada"/></svg>
+          <div>
+            <span class="mono text-gray-800">Em breve</span>
+            <h3 id="soon-title" class="display mt-1.5 text-[28px] leading-tight">Mais ferramentas a caminho.</h3>
+            <p class="mt-1.5 text-[17px] text-gray-800">A próxima lê as bases do X-Ray e do Knowledge Builder e gera os documentos que as equipes mais pedem.</p>
+          </div>
+          <a href="https://github.com/cmelo-brq/cmelo-brq.github.io/issues" class="btn btn-line-dark justify-self-start md:col-span-2 lg:col-span-1">Sugerir uma ferramenta <span class="arr" aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · Instalação -->
+  <section id="instalacao" class="bg-black py-24 text-white lg:py-32" aria-labelledby="install-title">
+    <div class="wrap">
+      <div class="mb-12 grid items-end gap-5 lg:mb-16 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-16">
+        <div>
+          <span class="mono mb-5 block text-gray-400">02 / Instalação</span>
+          <h2 id="install-title" class="display text-[clamp(44px,6.2vw,88px)] leading-none">Dois comandos no Claude Code.</h2>
+        </div>
+        <p class="max-w-[46ch] text-xl text-gray-400 lg:justify-self-end">Toda ferramenta é um plugin: adicione o repositório como marketplace e instale. O Claude Code é o ambiente mais indicado, porque lê pastas e repositórios grandes diretamente.</p>
+      </div>
+
+      <div class="grid gap-4 lg:grid-cols-2">
+        <article class="flex min-w-0 flex-col gap-6 rounded-lg border border-white/18 p-6 sm:p-10" aria-labelledby="install-xray">
+          <span class="tag tag-roxo">Código-fonte</span>
+          <h3 id="install-xray" class="display text-[clamp(26px,2.4vw,32px)] leading-tight">BRQ Software <span class="whitespace-nowrap">X-Ray</span></h3>
+          <div class="overflow-hidden rounded-md border border-white/18 bg-ink">
+            <div class="flex items-center justify-between gap-4 border-b border-white/18 py-2.5 pr-3 pl-5">
+              <span class="mono text-[11px] text-gray-400">Claude Code</span>
+              <button type="button" class="copy mono min-h-9 cursor-pointer rounded-full border-[1.5px] border-white/40 px-3.5 text-[11px] hover:border-white hover:bg-white hover:text-black" aria-label="Copiar comandos do Software X-Ray">Copiar</button>
+            </div>
+            <pre class="overflow-x-auto p-5 text-[15px] leading-[1.75]"><code>/plugin marketplace add cmelo-brq/brq-software-xray
+/plugin install brq-software-xray@brq-software-xray</code></pre>
+          </div>
+          <ul class="flex flex-col">
+            <li class="grid gap-1 border-t border-white/18 py-3 text-base text-gray-400 sm:grid-cols-[112px_minmax(0,1fr)] sm:gap-4"><span class="mono pt-0.5 text-xs text-white">Requisitos</span><span>Python 3.8+ (só a biblioteca padrão) e Git, recomendados.</span></li>
+            <li class="grid gap-1 border-t border-white/18 py-3 text-base text-gray-400 sm:grid-cols-[112px_minmax(0,1fr)] sm:gap-4"><span class="mono pt-0.5 text-xs text-white">Claude.ai</span><span>Compacte <code class="text-gray-300">skills/brq-software-xray</code> em .zip e envie em Configurações → Capacidades → Skills.</span></li>
+            <li class="grid gap-1 border-t border-white/18 py-3 text-base text-gray-400 sm:grid-cols-[112px_minmax(0,1fr)] sm:gap-4"><span class="mono pt-0.5 text-xs text-white">Peça</span><span>“Faça o raio-x do sistema em <code class="text-gray-300">C:\clientes\faturamento</code>.”</span></li>
+          </ul>
+        </article>
+
+        <article class="flex min-w-0 flex-col gap-6 rounded-lg border border-white/18 p-6 sm:p-10" aria-labelledby="install-kb">
+          <span class="tag tag-verde">Documentos</span>
+          <h3 id="install-kb" class="display text-[clamp(26px,2.4vw,32px)] leading-tight">BRQ Knowledge Builder</h3>
+          <div class="overflow-hidden rounded-md border border-white/18 bg-ink">
+            <div class="flex items-center justify-between gap-4 border-b border-white/18 py-2.5 pr-3 pl-5">
+              <span class="mono text-[11px] text-gray-400">Claude Code</span>
+              <button type="button" class="copy mono min-h-9 cursor-pointer rounded-full border-[1.5px] border-white/40 px-3.5 text-[11px] hover:border-white hover:bg-white hover:text-black" aria-label="Copiar comandos do Knowledge Builder">Copiar</button>
+            </div>
+            <pre class="overflow-x-auto p-5 text-[15px] leading-[1.75]"><code>/plugin marketplace add cmelo-brq/brq-knowledge-builder
+/plugin install brq-knowledge-base@brq-knowledge-base</code></pre>
+          </div>
+          <ul class="flex flex-col">
+            <li class="grid gap-1 border-t border-white/18 py-3 text-base text-gray-400 sm:grid-cols-[112px_minmax(0,1fr)] sm:gap-4"><span class="mono pt-0.5 text-xs text-white">Requisitos</span><span>Python 3.8+ e <code class="text-gray-300">pip install openpyxl pypdf</code>.</span></li>
+            <li class="grid gap-1 border-t border-white/18 py-3 text-base text-gray-400 sm:grid-cols-[112px_minmax(0,1fr)] sm:gap-4"><span class="mono pt-0.5 text-xs text-white">Claude.ai</span><span>Compacte <code class="text-gray-300">skills/brq-knowledge-base</code> em .zip e envie em Configurações → Capacidades → Skills. Também funciona no OpenAI Codex e no Cursor.</span></li>
+            <li class="grid gap-1 border-t border-white/18 py-3 text-base text-gray-400 sm:grid-cols-[112px_minmax(0,1fr)] sm:gap-4"><span class="mono pt-0.5 text-xs text-white">Peça</span><span>“Gere a base de conhecimento kb-projeto-atlas a partir de <code class="text-gray-300">C:\Clientes\Atlas</code>.”</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · Repositórios (lista viva da API do GitHub, ver assets/js/main.js) -->
+  <section id="repositorios" class="bg-gray-200 py-24 text-black lg:py-32" aria-labelledby="repos-title">
+    <div class="wrap">
+      <div class="mb-12 grid items-end gap-5 lg:mb-16 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-16">
+        <div>
+          <span class="mono mb-5 block text-gray-800">03 / Repositórios</span>
+          <h2 id="repos-title" class="display text-[clamp(44px,6.2vw,88px)] leading-none">Tudo aberto no GitHub.</h2>
+        </div>
+        <p class="max-w-[46ch] text-xl text-gray-800 lg:justify-self-end">A lista vem direto do GitHub e se atualiza sozinha: uma ferramenta nova aparece aqui assim que o repositório é publicado.</p>
+      </div>
+
+      <ul id="repo-list" class="border-b border-black/14" aria-live="polite"></ul>
+      <noscript><p class="border-t border-black/14 py-6 text-[17px] text-gray-800">Veja a lista completa em <a class="underline" href="https://github.com/cmelo-brq?tab=repositories">github.com/cmelo-brq</a>.</p></noscript>
+
+      <template id="repo-row">
+        <li class="border-t border-black/14">
+          <a class="group grid grid-cols-[minmax(0,1fr)_32px] items-center gap-x-4 gap-y-2 py-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)_130px_32px] md:gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1.6fr)_140px_210px_32px]">
+            <span data-name class="display col-start-1 row-start-1 text-[clamp(22px,2vw,28px)] leading-tight [overflow-wrap:anywhere] group-hover:underline group-hover:decoration-1 group-hover:underline-offset-[6px] md:col-auto md:row-auto"></span>
+            <span data-desc class="col-start-1 row-start-2 text-[17px] leading-snug text-gray-800 md:col-auto md:row-auto"></span>
+            <span data-lang class="tag col-start-1 row-start-3 justify-self-start border-[1.5px] border-black/14 py-[9px] md:col-auto md:row-auto md:self-center"></span>
+            <span data-date class="mono hidden text-xs text-gray-800 lg:block"></span>
+            <span class="col-start-2 row-start-1 text-right font-sans text-[22px] transition-transform group-hover:translate-x-[3px] group-hover:-translate-y-[3px] md:col-auto md:row-auto" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </template>
+
+      <div class="mono mt-6 flex flex-col justify-between gap-4 text-gray-800 sm:flex-row">
+        <span id="repo-count"></span>
+        <a href="https://github.com/cmelo-brq?tab=repositories" class="underline-offset-4 hover:underline">Ver todos no GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Rodapé -->
+<footer class="bg-black pt-24 pb-6 text-white">
+  <div class="wrap">
+    <div class="grid items-end gap-8 pb-16 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
+      <div>
+        <p class="display text-[clamp(40px,5.4vw,72px)] leading-none">Tem uma tarefa que se repete?</p>
+        <p class="mt-6 max-w-[52ch] text-lg text-gray-400">Ela pode virar a próxima ferramenta. Abra uma sugestão no GitHub, ou use, adapte e melhore as que já existem.</p>
+      </div>
+      <a href="https://github.com/cmelo-brq/cmelo-brq.github.io/issues" class="btn btn-light justify-self-start">Sugerir uma ferramenta <span class="arr" aria-hidden="true">↗</span></a>
+    </div>
+    <div class="mono grid items-center gap-4 border-t border-white/18 pt-5 text-gray-400 sm:grid-cols-[1fr_auto_1fr]">
+      <span>© <span data-year>2026</span> cmelo-brq</span>
+      <svg class="h-[26px] w-auto text-white" viewBox="0 0 1239 702" role="img" aria-label="BRQ"><use href="#logo-brq"/></svg>
+      <a href="#topo" class="hover:text-white sm:text-right">Voltar ao topo ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
