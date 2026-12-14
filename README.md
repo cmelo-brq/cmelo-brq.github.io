@@ -1,6 +1,9 @@
 # cmelo-brq.github.io
 
-Catálogo de ferramentas para o Claude feitas na BRQ: <https://cmelo-brq.github.io/>
+Catálogo de ferramentas feitas na BRQ, para o pessoal da BRQ: <https://cmelo-brq.github.io/>
+
+Tem ferramenta para várias tarefas do dia a dia, e não só para o Claude. As skills do Claude
+são um dos tipos de ferramenta do catálogo.
 
 Site estático para o GitHub Pages: **HTML5 + Tailwind CSS + BRQ Design System**. Não usa framework nem
 build no servidor; o CSS já vai compilado em `assets/css/site.css`.
@@ -47,3 +50,7 @@ para ver a versão nova no LinkedIn, use o [Post Inspector](https://www.linkedin
 ## Publicar
 
 Em **Settings → Pages**, escolha *Deploy from a branch*, branch `main`, pasta `/ (root)`.
+
+---
+
+Feito por CMelo.

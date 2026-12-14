@@ -1,7 +1,8 @@
 {
   "name": "cmelo-brq.github.io",
   "private": true,
-  "description": "Catálogo estático de ferramentas para o Claude. HTML5 + Tailwind CSS + BRQ Design System.",
+  "description": "Catálogo estático de ferramentas da BRQ, para o pessoal da BRQ. HTML5 + Tailwind CSS + BRQ Design System.",
+  "author": "CMelo",
   "scripts": {
     "build": "tailwindcss -i src/tailwind.css -o assets/css/site.css --minify",
     "watch": "tailwindcss -i src/tailwind.css -o assets/css/site.css --watch"
